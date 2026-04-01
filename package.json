@@ -1,0 +1,35 @@
+{
+  "name": "mcp-devops-toolkit",
+  "version": "1.0.0",
+  "description": "Extensible MCP server providing system health monitoring, Docker management, and developer tooling",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
+    "start": "node build/index.js",
+    "dev": "ts-node src/index.ts",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "devops",
+    "system-monitoring",
+    "docker",
+    "health-check",
+    "developer-tools",
+    "extensible"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "dockerode": "^4.0.4",
+    "os-utils": "^0.0.14"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/dockerode": "^3.3.26",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}

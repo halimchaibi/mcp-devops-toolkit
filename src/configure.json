@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "mcp-devops-toolkit": {
+      "command": "node",
+      "args": ["<PROJECT_ROOT>/build/index.js"],
+      "env": {
+        "DOCKER_SOCKET_PATH": "/var/run/docker.sock"
+      }
+    }
+  }
+}
